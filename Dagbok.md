@@ -8,4 +8,3 @@
 ## 20 Dec
 
 1. Gjort klart resten av de relevanta uppgifterna
-2. 
